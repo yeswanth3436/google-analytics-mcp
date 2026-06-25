@@ -1,0 +1,14 @@
+# Never commit real credentials
+.env
+*.token
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/

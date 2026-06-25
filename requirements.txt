@@ -1,0 +1,23 @@
+# Google Analytics (GA4) MCP Server dependencies
+# Install with:  pip install -r requirements.txt
+
+# MCP SDK (provides FastMCP)
+mcp>=1.2.0
+
+# GA4 Data API client (reports, realtime, metadata)
+google-analytics-data>=0.18.0
+
+# GA4 Admin API client (accounts, properties, data streams)
+google-analytics-admin>=0.22.0
+
+# OAuth helper used by get_refresh_token.py to log into a Google account
+google-auth-oauthlib>=1.2.0
+
+# Loads credentials from the local .env file
+python-dotenv>=1.0.0
+
+# Optional: only needed for .xlsx export (CSV export works without it)
+openpyxl>=3.1.0
+
+# Optional: only needed for ga4_chart_report (PNG charts)
+matplotlib>=3.7.0
